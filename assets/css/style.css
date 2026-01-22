@@ -1,0 +1,26 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #e93407;
+    padding: 0%;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td{
+    padding: 12px;
+    border: 2px solid #b81d7c  ;
+    text-align: left;
+}
+th{
+    background: #1f2937;
+    color: #31d81b;
+}
+tr:hover{
+    background: rebeccapurple;
+}
+h2{
+    color: black;
+    text-align: center;
+    font-size: 30px;
+}
